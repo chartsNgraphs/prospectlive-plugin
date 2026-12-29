@@ -8,7 +8,7 @@ Give Claude a donor's name and it shows the gifts on record: the recipient organ
 
 - "What are the largest gifts on record from Michael Bloomberg?"
 - "Show Michael Bloomberg's gifts to education organizations."
-- "Has Mark Cuban given to any health nonprofits, and when?"
+- "What has Mark Cuban given to, and when?"
 
 ## What's included
 
