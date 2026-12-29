@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prospectlive": {
+      "type": "http",
+      "url": "https://api.prospectlive.ai/mcp"
+    }
+  }
+}

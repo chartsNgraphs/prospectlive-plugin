@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "prospectlive",
+  "displayName": "ProspectLive",
+  "version": "1.0.0",
+  "description": "Search ProspectLive's charitable gift records to see what a donor has given, to which nonprofits, how much and when.",
+  "author": {
+    "name": "ProspectLive",
+    "email": "support@prospectlive.ai",
+    "url": "https://www.prospectlive.ai"
+  },
+  "homepage": "https://www.prospectlive.ai",
+  "license": "MIT",
+  "keywords": ["philanthropy", "fundraising", "nonprofit", "donors", "charitable-giving"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://app.prospectlive.ai/docs/mcp",
+  "supportUrl": "https://app.prospectlive.ai/support",
+  "privacyPolicyUrl": "https://www.prospectlive.ai/privacy",
+  "termsOfServiceUrl": "https://app.prospectlive.ai/terms"
+}
