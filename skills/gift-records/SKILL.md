@@ -78,6 +78,24 @@ in ProspectLive.
 - If a link has expired, run the same search again for a fresh one. In a file or document meant to
   be kept, tell the user the links will stop working.
 
+## Checking back for new gifts
+
+ProspectLive adds records over time, so a later search can find gifts that were not there before.
+
+- After a giving history or a search with no results, end with one short line suggesting the user
+  check back later for updates and new gifts. Say it once per conversation, and skip it when they
+  only wanted one specific fact.
+- Do not promise when new records will appear or how often they are added.
+- When the user comes back for an update, run the search again with the same details. Do not answer
+  from earlier results.
+- If the earlier results are available, compare the two by record `id` and lead with what is new. If
+  nothing is new, say so. If they are not available, show the current records and say you cannot
+  tell which are new. Compare the same pages in the same order, or a record that only moved between
+  pages will look new.
+- Call these "newly added records", not "recent gifts": a record added today can describe a gift
+  made years ago. Go by `gift_year` for when the gift was made.
+- Search again only when the user asks. Every check counts against the organization's limits.
+
 ## Being accurate
 
 - A name match is not proof of identity. Present medium, low and unlikely matches as possible
